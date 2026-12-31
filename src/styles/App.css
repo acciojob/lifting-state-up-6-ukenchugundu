@@ -1,1 +1,19 @@
+.todo-list-section h2 {
+  margin-inline-start: 40px;
+}
 
+.todo-list-section li {
+  margin-block: 6px;
+}
+
+.complete-btn {
+  margin-inline-start: 8px;
+  min-block-size: 24px;
+  min-inline-size: 24px;
+  cursor: pointer;
+}
+
+.complete-btn:focus-visible {
+  outline: 2px solid #005fcc;
+  outline-offset: 2px;
+}
